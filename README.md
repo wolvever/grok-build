@@ -84,6 +84,9 @@ The binary artifact is named `xai-grok-pager`; official installs ship it as
 
 ## Documentation
 
+The Cursor desktop rebuild architecture and round sequence are in
+[`REBUILD_PLAN.md`](REBUILD_PLAN.md).
+
 Full online documentation is available at
 [docs.x.ai/build/overview](https://docs.x.ai/build/overview).
 

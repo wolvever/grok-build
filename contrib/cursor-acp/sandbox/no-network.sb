@@ -1,0 +1,5 @@
+(version 1)
+(allow default)
+; The initialize probe needs stdio and local files, but no IP, DNS, loopback,
+; inbound, outbound, or Unix-socket network connections.
+(deny network*)
